@@ -1,0 +1,9 @@
+{
+  "name": "LinkedIn Profile Collector",
+  "slug": "linkedin-profile-collector",
+  "version": "0.1.0",
+  "description": "Collects only visible profile information from explicitly supplied LinkedIn profile URLs after a user-managed local browser sign-in.",
+  "compliance": "The user signs in directly in a visible local browser. This Actor never accepts passwords, bypasses auth walls, CAPTCHAs, checkpoints, rate limits, privacy controls, or platform restrictions. Use only with authorization and applicable platform terms.",
+  "requires_interactive_signin": true,
+  "supports_scheduling": false
+}

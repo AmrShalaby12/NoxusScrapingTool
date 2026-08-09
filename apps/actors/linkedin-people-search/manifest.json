@@ -1,0 +1,9 @@
+{
+  "name": "LinkedIn People Search",
+  "slug": "linkedin-people-search",
+  "version": "0.2.0",
+  "description": "Finds developers and other talent on LinkedIn by role, city, country, skills, company, and connection degree. Runs in the operator's own signed-in browser tab and returns only visible results.",
+  "compliance": "The user signs in directly in their own browser. This Actor never accepts passwords, bypasses auth walls, CAPTCHAs, checkpoints, rate limits, privacy controls, or platform restrictions. Use only with authorization and applicable platform terms.",
+  "requires_interactive_signin": true,
+  "supports_scheduling": false
+}

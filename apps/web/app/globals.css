@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f7f8fa;
+  color: #101318;
+  font-family: Arial, Helvetica, sans-serif;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+}
+::selection {
+  background: #cfe0ff;
+}
+
+.surface {
+  border: 1px solid #dde2e9;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(16, 19, 24, 0.06);
+}
+.muted {
+  color: #667085;
+}
+.focus-ring:focus-visible {
+  outline: 2px solid #1769ff;
+  outline-offset: 2px;
+}

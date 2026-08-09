@@ -1,0 +1,7 @@
+{
+  "name": "Business Directory Collector",
+  "slug": "business-directory-collector",
+  "version": "0.1.0",
+  "description": "Collects visible public business listing details from allowed directory URLs.",
+  "compliance": "Use only public directory pages permitted by the applicable terms. No login, hidden data, CAPTCHA solving, or evasion is supported."
+}

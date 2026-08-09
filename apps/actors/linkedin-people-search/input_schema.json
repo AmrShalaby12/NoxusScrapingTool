@@ -1,0 +1,64 @@
+{
+  "type": "object",
+  "properties": {
+    "keywords": {
+      "type": "string",
+      "title": "Role or keywords",
+      "description": "For example: Backend Developer, Flutter Developer, CEO.",
+      "minLength": 2,
+      "maxLength": 200
+    },
+    "city": {
+      "type": "string",
+      "title": "City",
+      "description": "For example: Cairo, Riyadh, Amsterdam.",
+      "default": "",
+      "maxLength": 120
+    },
+    "country": {
+      "type": "string",
+      "title": "Country",
+      "description": "For example: Egypt, Saudi Arabia, Netherlands.",
+      "default": "",
+      "maxLength": 120
+    },
+    "skills": {
+      "type": "array",
+      "title": "Skills",
+      "description": "Added to the search query, one skill per line.",
+      "default": [],
+      "maxItems": 10,
+      "items": { "type": "string", "maxLength": 60 }
+    },
+    "current_company": {
+      "type": "string",
+      "title": "Company",
+      "default": "",
+      "maxLength": 120
+    },
+    "network_depth": {
+      "type": "array",
+      "title": "Connection degree",
+      "description": "F = 1st, S = 2nd, O = 3rd+.",
+      "default": [],
+      "maxItems": 3,
+      "items": { "type": "string", "enum": ["F", "S", "O"] }
+    },
+    "limit": {
+      "type": "integer",
+      "title": "Maximum visible results",
+      "minimum": 1,
+      "maximum": 100,
+      "default": 25
+    },
+    "login_wait_seconds": {
+      "type": "integer",
+      "title": "Manual sign-in wait",
+      "minimum": 30,
+      "maximum": 600,
+      "default": 300
+    }
+  },
+  "required": ["keywords"],
+  "additionalProperties": false
+}

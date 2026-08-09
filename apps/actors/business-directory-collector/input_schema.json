@@ -1,0 +1,10 @@
+{
+  "type": "object",
+  "properties": {
+    "urls": {"type": "array", "minItems": 1, "maxItems": 50, "items": {"type": "string", "format": "uri"}},
+    "allowed_domains": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "request_delay_ms": {"type": "integer", "minimum": 1000, "maximum": 60000, "default": 2000}
+  },
+  "required": ["urls", "allowed_domains"],
+  "additionalProperties": false
+}

@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Noxus Browser Helper",
+  "version": "0.2.0",
+  "description": "Opens LinkedIn in a tab beside Noxus and returns only the visible results the operator explicitly requested.",
+  "permissions": ["storage", "tabs", "scripting"],
+  "host_permissions": [
+    "http://localhost:3000/*",
+    "http://127.0.0.1:3000/*",
+    "http://localhost:8000/*",
+    "http://127.0.0.1:8000/*",
+    "https://www.linkedin.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://localhost:3000/*", "http://127.0.0.1:3000/*"],
+      "js": ["noxus-bridge.js"],
+      "run_at": "document_start"
+    }
+  ]
+}

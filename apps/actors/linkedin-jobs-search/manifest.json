@@ -1,0 +1,9 @@
+{
+  "name": "LinkedIn Jobs Search",
+  "slug": "linkedin-jobs-search",
+  "version": "0.2.0",
+  "description": "Finds open roles on LinkedIn by title, city, and country, with date posted, experience level, employment type, and remote/hybrid filters. Runs in the operator's own signed-in browser tab and returns only visible results.",
+  "compliance": "The user signs in directly in their own browser. This Actor never accepts passwords, bypasses auth walls, CAPTCHAs, checkpoints, rate limits, privacy controls, or platform restrictions. Use only with authorization and applicable platform terms.",
+  "requires_interactive_signin": true,
+  "supports_scheduling": false
+}

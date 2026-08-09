@@ -1,0 +1,26 @@
+{
+  "type": "object",
+  "properties": {
+    "urls": {
+      "type": "array",
+      "title": "LinkedIn profile URLs",
+      "description": "One explicitly authorized public profile URL per line. A visible local browser will request sign-in when required.",
+      "minItems": 1,
+      "maxItems": 10,
+      "items": {
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https://(www\\.)?linkedin\\.com/in/[^/?#]+/?(?:[?#].*)?$"
+      }
+    },
+    "login_wait_seconds": {
+      "type": "integer",
+      "title": "Manual sign-in wait",
+      "minimum": 30,
+      "maximum": 600,
+      "default": 300
+    }
+  },
+  "required": ["urls"],
+  "additionalProperties": false
+}

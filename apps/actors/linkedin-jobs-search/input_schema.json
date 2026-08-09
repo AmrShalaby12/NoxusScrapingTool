@@ -1,0 +1,108 @@
+{
+  "type": "object",
+  "properties": {
+    "keywords": {
+      "type": "string",
+      "title": "Job title or keywords",
+      "description": "For example: Backend Developer, React Engineer, Data Analyst.",
+      "minLength": 2,
+      "maxLength": 200
+    },
+    "city": {
+      "type": "string",
+      "title": "City",
+      "description": "For example: Cairo, Dubai, Berlin. Leave empty to search a whole country.",
+      "default": "",
+      "maxLength": 120
+    },
+    "country": {
+      "type": "string",
+      "title": "Country",
+      "description": "For example: Egypt, United Arab Emirates, Germany.",
+      "default": "",
+      "maxLength": 120
+    },
+    "date_posted": {
+      "type": "string",
+      "title": "Date posted",
+      "enum": ["any", "past_24_hours", "past_week", "past_month"],
+      "default": "any"
+    },
+    "experience_levels": {
+      "type": "array",
+      "title": "Experience level",
+      "default": [],
+      "maxItems": 6,
+      "items": {
+        "type": "string",
+        "enum": [
+          "internship",
+          "entry_level",
+          "associate",
+          "mid_senior",
+          "director",
+          "executive"
+        ]
+      }
+    },
+    "employment_types": {
+      "type": "array",
+      "title": "Employment type",
+      "default": [],
+      "maxItems": 7,
+      "items": {
+        "type": "string",
+        "enum": [
+          "full_time",
+          "part_time",
+          "contract",
+          "temporary",
+          "internship",
+          "volunteer",
+          "other"
+        ]
+      }
+    },
+    "workplace_types": {
+      "type": "array",
+      "title": "Workplace type",
+      "default": [],
+      "maxItems": 3,
+      "items": { "type": "string", "enum": ["on_site", "remote", "hybrid"] }
+    },
+    "easy_apply_only": {
+      "type": "boolean",
+      "title": "Easy Apply only",
+      "default": false
+    },
+    "sort_by": {
+      "type": "string",
+      "title": "Sort by",
+      "enum": ["relevance", "most_recent"],
+      "default": "relevance"
+    },
+    "geo_id": {
+      "type": "string",
+      "title": "LinkedIn geoId",
+      "description": "Optional exact LinkedIn location id, when you already know it.",
+      "default": "",
+      "maxLength": 32
+    },
+    "limit": {
+      "type": "integer",
+      "title": "Maximum visible results",
+      "minimum": 1,
+      "maximum": 100,
+      "default": 25
+    },
+    "login_wait_seconds": {
+      "type": "integer",
+      "title": "Manual sign-in wait",
+      "minimum": 30,
+      "maximum": 600,
+      "default": 300
+    }
+  },
+  "required": ["keywords"],
+  "additionalProperties": false
+}

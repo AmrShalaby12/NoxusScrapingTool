@@ -1,0 +1,7 @@
+{
+  "name": "HTTP JSON Collector",
+  "slug": "http-json-collector",
+  "version": "0.1.0",
+  "description": "Collects JSON from explicitly supplied authorized public endpoints.",
+  "compliance": "Use only endpoints that are public or explicitly authorized. Secrets are not logged."
+}

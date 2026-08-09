@@ -1,0 +1,7 @@
+{
+  "name": "Website Metadata Collector",
+  "slug": "website-metadata-collector",
+  "version": "0.1.0",
+  "description": "Collects metadata from explicitly supplied public URLs.",
+  "compliance": "Only use public URLs that you are authorized to access. This actor does not bypass access controls."
+}
